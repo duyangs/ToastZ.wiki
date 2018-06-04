@@ -1,5 +1,7 @@
 **Welcome to the ToastZ wiki!**
 
+>ToastZ is a customizable Toast. It is quite individual, concise and powerful. Please read the document and source code for details.
+
 ## Integrated approach：
 - **Gradle**
 
