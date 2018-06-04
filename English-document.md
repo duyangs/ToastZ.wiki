@@ -1,6 +1,49 @@
 **Welcome to the ToastZ wiki!**
 
 ## Integrated approach：
+- **Gradle**
+
+*Step1.Add it in your root build.gradle at the end of repositories:*
+
+```groovy
+	allprojects {
+		repositories {
+			...
+			maven { url 'https://jitpack.io' }
+		}
+	}
+```
+
+*Step2.Add the dependency:*
+
+```groovy
+	dependencies {
+	        implementation 'com.github.duyangs:ToastZ:0.0.1'
+	}
+```
+
+- **Maven**
+
+*Step 1. Add the JitPack repository to your build file*
+
+```groovy
+	<repositories>
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository>
+	</repositories>
+```
+
+*Step 2. Add the dependency*
+
+```groovy
+	<dependency>
+	    <groupId>com.github.duyangs</groupId>
+	    <artifactId>ToastZ</artifactId>
+	    <version>0.0.1</version>
+	</dependency>
+```
 
 ## Configuration method：
 - Conventional mode
