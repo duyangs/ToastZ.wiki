@@ -90,13 +90,13 @@ ToastZ.cancelToast()//Manually canceling the Toast
 
 ```java
 //normal
-ToastZ.normal(@NonNull msg: Any)
+ToastZ.normal(msg: Any)
 
-ToastZ.normal(@NonNull msg: Any, gravity: Int)
+ToastZ.normal(msg: Any, gravity: Int)
 
-ToastZ.normal(@NonNull msg: Any, gravity: Int, duration: Int)
+ToastZ.normal(msg: Any, gravity: Int, duration: Int)
 
-ToastZ.normal(@NonNull msg: Any, gravity: Int, duration: Int, icon: Drawable?)
+ToastZ.normal(msg: Any, gravity: Int, duration: Int, icon: Drawable?)
 
     /**
      * @param msg Any Need to show information，only StringRes or String.
@@ -105,14 +105,14 @@ ToastZ.normal(@NonNull msg: Any, gravity: Int, duration: Int, icon: Drawable?)
      * @param icon Icon of Toast, only Drawable
      * @param withIcon Whether to show Toast icon,true or false.
      */
-ToastZ.normal(@NonNull msg: Any, gravity: Int, duration: Int, icon: Drawable?, withIcon: Boolean)
+ToastZ.normal(msg: Any, gravity: Int, duration: Int, icon: Drawable?, withIcon: Boolean)
 
 //success
-ToastZ.success(@NonNull msg: Any)
+ToastZ.success(msg: Any)
 
-ToastZ.success(@NonNull msg: Any, gravity: Int)
+ToastZ.success(msg: Any, gravity: Int)
 
-ToastZ.success(@NonNull msg: Any, gravity: Int, duration: Int)
+ToastZ.success(msg: Any, gravity: Int, duration: Int)
 
     /**
      * @param msg Any Need to show information，only StringRes or String.
@@ -120,14 +120,14 @@ ToastZ.success(@NonNull msg: Any, gravity: Int, duration: Int)
      * @param duration Toast display time, Toast.LENGTH_SHORT or Toast.LENGTH_LONG.
      * @param withIcon Whether to show Toast icon,true or false.
      */
-ToastZ.success(@NonNull msg: Any, gravity: Int, duration: Int, withIcon: Boolean)
+ToastZ.success(msg: Any, gravity: Int, duration: Int, withIcon: Boolean)
 
 //info
-ToastZ.info(@NonNull msg: Any)
+ToastZ.info(msg: Any)
 
-ToastZ.info(@NonNull msg: Any, gravity: Int)
+ToastZ.info(msg: Any, gravity: Int)
 
-ToastZ.info(@NonNull msg: Any, gravity: Int, duration: Int)
+ToastZ.info(msg: Any, gravity: Int, duration: Int)
 
     /**
      * @param msg Any Need to show information，only StringRes or String.
@@ -135,14 +135,14 @@ ToastZ.info(@NonNull msg: Any, gravity: Int, duration: Int)
      * @param duration Toast display time, Toast.LENGTH_SHORT or Toast.LENGTH_LONG.
      * @param withIcon Whether to show Toast icon,true or false.
      */
-ToastZ.info(@NonNull msg: Any, gravity: Int, duration: Int, withIcon: Boolean)
+ToastZ.info(msg: Any, gravity: Int, duration: Int, withIcon: Boolean)
 
 //warning
-ToastZ.warning(@NonNull msg: Any)
+ToastZ.warning(msg: Any)
 
-ToastZ.warning(@NonNull msg: Any, gravity: Int)
+ToastZ.warning(msg: Any, gravity: Int)
 
-ToastZ.warning(@NonNull msg: Any, gravity: Int, duration: Int)
+ToastZ.warning(msg: Any, gravity: Int, duration: Int)
 
     /**
      * @param msg Any Need to show information，only StringRes or String.
@@ -150,14 +150,14 @@ ToastZ.warning(@NonNull msg: Any, gravity: Int, duration: Int)
      * @param duration Toast display time, Toast.LENGTH_SHORT or Toast.LENGTH_LONG.
      * @param withIcon Whether to show Toast icon,true or false.
      */
-ToastZ.warning(@NonNull msg: Any, gravity: Int, duration: Int, withIcon: Boolean)
+ToastZ.warning(msg: Any, gravity: Int, duration: Int, withIcon: Boolean)
 
 //error
-ToastZ.error(@NonNull msg: Any)
+ToastZ.error(msg: Any)
 
-ToastZ.error(@NonNull msg: Any, gravity: Int)
+ToastZ.error(msg: Any, gravity: Int)
 
-ToastZ.error(@NonNull msg: Any, gravity: Int, duration: Int)
+ToastZ.error(msg: Any, gravity: Int, duration: Int)
 
     /**
      * @param msg Any Need to show information，only StringRes or String.
@@ -165,14 +165,14 @@ ToastZ.error(@NonNull msg: Any, gravity: Int, duration: Int)
      * @param duration Toast display time, Toast.LENGTH_SHORT or Toast.LENGTH_LONG.
      * @param withIcon Whether to show Toast icon,true or false.
      */
-ToastZ.error(@NonNull msg: Any, gravity: Int, duration: Int, withIcon: Boolean)
+ToastZ.error(msg: Any, gravity: Int, duration: Int, withIcon: Boolean)
 
 //custom
-ToastZ.custom(@NonNull msg: Any, @DrawableRes icon: Drawable, @ColorInt tintColor: Int, duration: Int)
+ToastZ.custom(msg: Any, @DrawableRes icon: Drawable, @ColorInt tintColor: Int, duration: Int)
 
-ToastZ.custom(@NonNull msg: Any, gravity: Int, @DrawableRes icon: Drawable, @ColorInt tintColor: Int, duration: Int)
+ToastZ.custom(msg: Any, gravity: Int, @DrawableRes icon: Drawable, @ColorInt tintColor: Int, duration: Int)
 
-ToastZ.custom(@NonNull msg: Any, gravity: Int, @DrawableRes icon: Drawable, @ColorInt tintColor: Int, duration: Int, withIcon: Boolean)
+ToastZ.custom(msg: Any, gravity: Int, @DrawableRes icon: Drawable, @ColorInt tintColor: Int, duration: Int, withIcon: Boolean)
 
     /**
      * @param msg Any Need to show information，only StringRes or String.
@@ -183,7 +183,7 @@ ToastZ.custom(@NonNull msg: Any, gravity: Int, @DrawableRes icon: Drawable, @Col
      * @param withIcon Whether to show Toast icon,true or false.
      * @param shouldTint Whether to modify the Toast background,true or false.
      */
-ToastZ.custom(@NonNull msg: Any, gravity: Int, @DrawableRes iconRes: Int, @ColorInt tintColor: Int, duration: Int,
+ToastZ.custom(msg: Any, gravity: Int, @DrawableRes iconRes: Int, @ColorInt tintColor: Int, duration: Int,
                withIcon: Boolean, shouldTint: Boolean)
 ```
 
